@@ -62,7 +62,7 @@ No agent? Click **[Use this template](https://github.com/new?template_name=accou
 ## Questions
 
 **Can CPA firm websites in the US use it?**  
-Yes, after a text pass. The layout, the fee table and the booking form suit any practice, but the demo copy is British: amounts in pounds, VAT, HMRC, Making Tax Digital, self-assessment, corporation tax and statutory accounts appear in the services, prices, questions and team. Swap them for your own terms and it becomes a CPA website template.
+Yes, after a text pass. The layout, the fee table and the booking form suit any practice, but the demo copy is British: amounts in pounds, VAT, HMRC, Making Tax Digital, self-assessment, corporation tax and statutory accounts appear in the services, prices, questions and team. Swap them for your own terms and it becomes a CPA website template. A firm that wants a React site can take the nextjs folder, the same page as a [Tailwind CSS design template](https://8b.com/templates/tailwind/) with v4 set up.
 
 **Where does the first-call form send its messages?**  
 Nowhere yet. A visitor must fill in a name and an email, after which the fields empty and a thank-you line shows, yet nothing is sent. For real delivery, attach the form to Formspree or Netlify Forms by the steps in AGENTS.md, or scrap it and leave the email link standing. Reword the confirmation text as well: it pledges a call inside one working day.
@@ -78,6 +78,15 @@ As an accounting website template it suits a firm that sells fixed monthly servi
 
 - Replace what is marked `data-8b-placeholder` (social preview image, favicon, phone, email, form, map) and the invented demo facts; [AGENTS.md](AGENTS.md) lists them.
 - The form sends nothing yet: connect it to Formspree or Netlify Forms, or remove it.
+
+## Next.js version
+
+The same page as a Next.js 16 project (React 19, TypeScript, Tailwind CSS v4 set up, static export) is in [`nextjs/`](nextjs/), with its own README.md and AGENTS.md:
+
+```bash
+npx degit 8bsite/accounting-firm-website-template/nextjs my-site
+cd my-site && npm install && npm run dev
+```
 
 ## Tech
 
