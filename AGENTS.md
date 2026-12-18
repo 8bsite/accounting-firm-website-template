@@ -20,7 +20,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md, `previews
 - The brand name is split in two halves in two places: the footer wordmark (.ft-a, .ft-b; its style="--len:8" is the number of characters of the whole word and sizes it to fill the width) and the grey corner halves (.ghost__a, .ghost__b). Split your name the same way, or put the whole name in the first half and leave the second empty.
 - Colours and fonts are variables in `:root` (`data-8b-part="tokens"`): `--color-1` #ffffff (page background, white review sheets, text on the black screen), `--color-2` #0b0b0b (text, vertical rule, buttons, black second screen, switch tiles once their ring closes), `--color-3` #f2f2f2 (grey client cards, alternate review sheets, switch tiles waiting for their ring), `--color-4` #6b6b6b (labels, column heads, roles, captions, month tasks the marker has not reached), `--color-5` #8f8f8f (grey wordmark halves in the screen corners, ring tracks), `--color-6` #d12a1e (the only accent: level bubble, logo dot, month marker, rings, button hover, full stop), `--color-8` #dadada (hairlines between service rows and under each fee item); body text needs 4.5:1 contrast.
 - With reduced motion the page must read in full.
-- Keep the header comment and `<meta name="generator">`. Keep the "Design: 8B" footer link unless the site owner asks to remove it.
+- Keep the header comment (its copyright notice is the one condition of the MIT license) and `<meta name="generator">`. Keep the "Design: 8B" footer link unless the site owner asks to remove it.
 
 ## Replace
 - `data-8b-placeholder` (og-image, favicon, phone, email, form, map): real value in, attribute out; no value, remove the row (no image: drop `og:image`, set `twitter:card` to `summary`).
